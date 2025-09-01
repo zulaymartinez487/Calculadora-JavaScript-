@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Estilos/Lenguaje.css">
+    <title>Lenguaje</title>
+</head>
+<body>
+  <div class="card">
+      <h1>Calculadora de Lenguajes</h1>
+        <div class="row">
+          <div class="col">
+            <label for="langA">Lenguaje A (separe cadenas con coma)</label>
+            <textarea id="langA" class="input" placeholder="ej: a, b, ab, epsilon"></textarea>
+          </div>
+          <div class="col">
+            <label for="langB">Lenguaje B (separe cadenas con coma)</label>
+            <textarea id="langB" class="input" placeholder="ej: b, c, bc"></textarea>
+          </div>
+        </div>
+  </div>
+
+
+<div class="params">
+  <div>
+      <label class="small">Parámetros</label>
+    <div class="param-row">
+      <input id="powerN" type="number" min="0" placeholder="n (potenciación)" />
+      <input id="kleeneLimit" type="number" min="0" placeholder="Límite cierre (p.ej. 3)" />
+    </div>
+
+     <div class="small note">
+      <p>Nota: para cierres (Kleene/+) generamos resultado hasta el límite indicado para evitar infinitos.</p>
+     </div>
+  </div>
+</div>
+
+
+<div class="ops">
+      <label class="small">Operaciones</label>
+  <div class="controls">
+      <button class="op" data-op="union">Unión (A ∪ B)</button>
+      <button class="op" data-op="inter">Intersección (A ∩ B)</button>
+      <button class="op" data-op="a-b">A - B</button>
+      <button class="op" data-op="b-a">B - A</button>
+      <button class="op" data-op="concat">Concatenación (A⋅B)</button>
+      <button class="op" data-op="pow">Potenciación A^n</button>
+      <button class="op" data-op="inv">Inversa (A^R)</button>
+      <button class="op" data-op="kleene">Cierre de Kleene (A*)</button>
+      <button class="op" data-op="plus">Cierre Positivo (A+)</button>
+      <button class="secondary" id="swapBtn">Intercambiar A↔B</button>
+      <button class="secondary" id="clearBtn">Limpiar</button>
+  </div>
+</div>
+
+
+
+<div class="result-area">
+  <label class="small">Resultado</label>
+  <pre id="result"></pre>
+</div>
+
+
+ <div class="regresar-container">
+     <button class="btn-regresar" onclick="window.location.href='../index.html'">
+        Regresar al Menú Principal
+      </button>
+  </div>
+
+  <script src="/baken/Lenguaje.js"></script>
+</body>
+</html>

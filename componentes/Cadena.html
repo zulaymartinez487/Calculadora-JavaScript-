@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Cadenas</title>
+  <link rel="stylesheet" href="/Estilos/cadena.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Calculadora de Cadenas</h2>
+
+    <div class="field">
+      <label>Cadena 1:</label>
+      <input type="text" id="cadena1" value="hola">
+    </div>
+
+    <div class="field">
+      <label>Cadena 2 (para concatenación):</label>
+      <input type="text" id="cadena2" value="mundo">
+    </div>
+
+    <div class="field">
+      <label>Potencia (n):</label>
+      <input type="number" id="potencia" value="3" min="1">
+    </div>
+
+    <div class="buttons">
+      <button onclick="longitud()">Longitud</button>
+      <button onclick="concatenar()">Concatenación</button>
+      <button onclick="potenciaCadena()">Potencia</button>
+      <button onclick="inversa()">Inversa</button>
+      
+    </div>
+
+    <div class="regresar-container">
+            <button class="btn-regresar" onclick="window.location.href='../index.html'">
+              Regresar al Menú Principal
+            </button>
+    </div>
+
+    <h3>Resultado: <span id="resultado"></span></h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
